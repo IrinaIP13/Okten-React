@@ -4,7 +4,7 @@ export type User = {
     fullName: string;
 }
 
-export type CommentsModel = {
+export type CommentModel = {
     id: number;
     body: string;
     postId: number;

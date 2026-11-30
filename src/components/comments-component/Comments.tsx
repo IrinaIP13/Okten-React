@@ -1,9 +1,9 @@
 import {useEffect, useState} from "react";
 import {loadComments} from "../../service/api.service.ts";
-import type {CommentsModel} from "../../models/CommentsModel.ts";
+import type {CommentModel} from "../../models/CommentModel.ts";
 
 export const Comments = () => {
-    const [comments, setComments] = useState<CommentsModel[]>([]);
+    const [comments, setComments] = useState<CommentModel[]>([]);
     useEffect(() => {
         async function fetchComments() {
             const allComments = await loadComments();

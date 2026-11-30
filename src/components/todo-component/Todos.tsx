@@ -1,9 +1,9 @@
 import {useEffect, useState} from "react";
-import type {TodosModel} from "../../models/TodosModel.ts";
+import type {TodoModel} from "../../models/TodoModel.ts";
 import {loadTodos} from "../../service/api.service.ts";
 
 export const Todos = () => {
-    const [todos, setTodos] = useState<TodosModel[]>([]);
+    const [todos, setTodos] = useState<TodoModel[]>([]);
     useEffect(() => {
         async function fetchTodos() {
             const allTodos = await loadTodos();

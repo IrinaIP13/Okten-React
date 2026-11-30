@@ -1,4 +1,4 @@
-export type TodosModel = {
+export type TodoModel = {
   id: number;
   todo: string;
   completed: boolean;
