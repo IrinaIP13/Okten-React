@@ -12,21 +12,21 @@ import {JComments} from "../components/JComments.tsx";
 
 export const router = createBrowserRouter([
     {
-        path: "", element: <App/>,
+        path: "/", element: <App/>,
         children: [
             {
-                path: "users/", element: <UsersComponent/>,
+                path: "users", element: <UsersComponent/>,
                 children: [
                     {path: "jsonplaceholder", element: <JUsers/>},
                     {path: "dummyjson", element: <DUsers/>}
                 ]
             },
-            {path: "posts/", element: <PostsComponent/>,
+            {path: "posts", element: <PostsComponent/>,
                 children: [
                     {path: "jsonplaceholder", element: <JPosts/>},
                     {path: "dummyjson", element: <DPosts/>}
                 ]},
-            {path: "comments/", element: <CommentsComponent/>,
+            {path: "comments", element: <CommentsComponent/>,
                 children: [
                     {path: "jsonplaceholder", element: <JComments/>},
                 ]}
