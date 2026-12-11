@@ -8,7 +8,7 @@ export const JUsersComponent = () => {
     const [users, setUsers] = useState<JUser[]>([]);
 
     useEffect(() => {
-        jUserService.getJUsers().then((allUsers) => setUsers(allUsers));
+        jUserService.getJUsers().then(allUsers => setUsers(allUsers));
     }, []);
 
     return (

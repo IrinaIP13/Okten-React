@@ -28,7 +28,7 @@ export const router = createBrowserRouter([
                     {path: "jsonplaceholder", element: <JPostsComponent/>},
                     {path: "dummyjson", element: <DPostsComponent/>}
                 ]},
-            {path: "comments", element: <CommentsPage/>,
+            {path: "comments",
                 children: [
                     {index: true, element: <CommentsPage/>},
                     {path: "jsonplaceholder", element: <JCommentsComponent/>},
